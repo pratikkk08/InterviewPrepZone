@@ -1,0 +1,12 @@
+{
+  "name": "ipz-client",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo \"no build yet\"",
+    "lint": "echo \"no lint yet\""
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

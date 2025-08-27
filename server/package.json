@@ -1,0 +1,11 @@
+{
+  "name": "ipz-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js",
+    "build": "echo \"no build yet\"",
+    "lint": "echo \"no lint yet\""
+  }
+}
